@@ -1,0 +1,33 @@
+{
+  "generated": "2026-11-18",
+  "note": "ATV 内置 FFmpeg 组件清单。SHA-256 用于校验文件完整性。",
+  "platforms": {
+    "macos-arm64": {
+      "file": "ffmpeg",
+      "version": "8.0",
+      "size": 51551944,
+      "sha256": "77d2c853f431318d55ec02676d9b2f185ebfdddb9f7677a251fbe453affe025a",
+      "kind": "Mach-O 64-bit arm64 static build",
+      "source": "https://www.osxexperts.net/ (via npm @drbearzay/ffmpeg-darwin-arm64@8.0.1)",
+      "license": "GPL"
+    },
+    "windows-x86_64": {
+      "file": "ffmpeg.exe",
+      "version": "8.0.x",
+      "size": 98730496,
+      "sha256": "1fcb0cb525085cc5be3ad4be16799d60786b65cc36951622a018d00f78c0fb5d",
+      "kind": "PE32+ x86-64 static build",
+      "source": "https://registry.npmjs.org/@drbearzay/ffmpeg-win32-x64 (8.0.1)",
+      "license": "GPLv3 (build configured with --enable-gpl --enable-version3)"
+    },
+    "macos-x86_64": {
+      "file": "ffmpeg",
+      "version": "8.0",
+      "size": 78290848,
+      "sha256": "df3f1e3facdc1ae0ad0bd898cdfb072fbc9641bf47b11f172844525a05db8d11",
+      "kind": "Mach-O 64-bit x86_64 static build",
+      "source": "https://www.osxexperts.net/ (via npm @drbearzay/ffmpeg-darwin-x64@8.0.1)",
+      "license": "GPL"
+    }
+  }
+}

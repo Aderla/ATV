@@ -1,0 +1,7 @@
+__pycache__/
+*.py[cod]
+.pycache_check/
+.DS_Store
+config.json
+ATV-error.log
+ATV.log

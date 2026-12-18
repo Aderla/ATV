@@ -1,0 +1,5 @@
+Package: @drbearzay/ffmpeg-darwin-x64@8.0.1
+URL: https://registry.npmjs.org/@drbearzay/ffmpeg-darwin-x64/-/ffmpeg-darwin-x64-8.0.1.tgz
+Build: osxexperts / FFmpeg 8.0
+Platform: macos-x86_64
+Downloaded by ATV tools/fetch_ffmpeg.py
